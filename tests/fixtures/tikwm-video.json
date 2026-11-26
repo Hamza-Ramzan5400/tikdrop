@@ -1,0 +1,24 @@
+{
+  "code": 0,
+  "data": {
+    "author": {
+      "avatar": "https://p16-sign.tiktokcdn.com/avatar.jpg",
+      "nickname": "Creator Name",
+      "unique_id": "creator"
+    },
+    "cover": "https://p16-sign.tiktokcdn.com/cover.jpg",
+    "duration": 21,
+    "hdplay": "https://v16.tiktokcdn.com/hd.mp4",
+    "id": "7340000000000000000",
+    "music": "https://sf16.tiktokcdn.com/music.mp3",
+    "music_info": {
+      "play": "https://sf16.tiktokcdn.com/music.mp3",
+      "title": "original sound"
+    },
+    "origin_cover": "https://p16-sign.tiktokcdn.com/origin.jpg",
+    "play": "https://v16.tiktokcdn.com/play.mp4",
+    "title": "Sample dance video #fyp",
+    "wmplay": "https://v16.tiktokcdn.com/wm.mp4"
+  },
+  "msg": "success"
+}

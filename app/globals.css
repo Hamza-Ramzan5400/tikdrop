@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+/* Bulletproof against horizontal scroll on any phone/browser: clip any
+   stray wide element at the body level (clip keeps sticky headers working). */
+body { background: #FFF8EC; overflow-x: hidden; overflow-x: clip; }
+img, video { max-width: 100%; }
+::selection { background: #A3E635; }
